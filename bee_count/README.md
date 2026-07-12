@@ -6,6 +6,7 @@
 - **주요 기여**: 데이터셋 구축부터 모델 학습 및 평가까지 엔드투엔드 파이프라인 개발
 
 <img width="1197" height="513" alt="image" src="https://github.com/user-attachments/assets/1b6bc636-9195-4cf8-94dc-62e43b5b0c16" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/ab7fd813-0e11-46c1-8138-f27941d355e7" />
 
 ---
 
